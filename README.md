@@ -1,2 +1,2 @@
 # Html-Revision
-a code for basic practice &amp; revision of Html
+HTML code practice for learn basic tags  
