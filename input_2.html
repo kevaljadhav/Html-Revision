@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form_html</title>
+    <style>
+        body{
+            background-color: #414141;
+            color: aliceblue;
+            font-style: inherit;
+            text-align: center;
+            border:  1px solid steelblue;
+            
+        }
+        button{
+            background: green;
+            color: white;
+            text-align: center;
+            padding: 20px 20px 20px 20px;
+        }
+        input{
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 20px 20px 20px 20px;
+        }
+    </style>
+    
+</head>
+<body>
+    <h1>Form in HTML</h1>
+    <form action="url" method="POST" accept-charset="UTF-8" autocomplete="off">
+
+        <label for="fname">First name : </label>
+        <input type="text " placeholder="Enter the full name" name="fname" id="fname" value="keval" required><br><br>
+
+        <label for="password">password</label>
+        <input type="password" name="password" id="password"><br><br>
+    
+        <label for="search">Search: </label>
+        <input type="search" name="search" id="search"><br><br>
+
+        
+        <select name="editor" id="editor" >
+            <option value="vscode">vscode</option>
+            <option value="sublime">sublime</option>
+        </select><br>
+        
+        <select name="distric" id="distric" >
+            <option value="distric">surat</option>
+            <option value="distric">vapi</option>
+            <option value="distric">gandhinagar</option>
+            <option value="distric">bardoli</option>
+        </select><br>
+
+
+        <input type="reset" value="reset" ><br>
+
+        <button type="submit" name="submit">Submit</button><br>
+
+        <input type="date" name="date" id="date"><br>
+
+        <label for="range">range :</label>
+        <input type="range" name="range" id="range"
+        min="0" max="100" ><br>
+
+        <label for="color"></label>
+        <input type="color" name="color" id="color">
+
+        <input type="time" name="time" id="time">
+
+     </form>
+</body>
+</html>
